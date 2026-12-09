@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 96" fill="none">
+  <g transform="translate(7 5)" stroke="#4bc892" stroke-width="8" stroke-linecap="round">
+    <path d="M57 8a40 40 0 0 1 35 20"/><path d="m90 14 5 17-17-4"/>
+    <path d="M92 68A40 40 0 0 1 61 84"/><path d="m75 84-17 3 6-16"/>
+    <path d="M22 72A40 40 0 0 1 17 31"/><path d="m11 42 5-17 10 14"/>
+  </g>
+  <g transform="translate(31 28)" stroke="#e7f439" stroke-width="5">
+    <ellipse cx="25" cy="22" rx="22" ry="11"/><ellipse cx="25" cy="22" rx="11" ry="22"/><path d="M3 22h44M25 1v42"/>
+  </g>
+  <text x="122" y="63" fill="#f4f3f6" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="700" letter-spacing="-2">SustainESG</text>
+</svg>

@@ -16,6 +16,7 @@
 .portrait-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;opacity:0;transition:opacity .35s}.portrait-photo-visible{opacity:1}
 .timeline-details{margin:10px 0 0;padding-left:15px;color:#928f9b;font-size:10px;line-height:1.75}.timeline-details li{padding-left:3px;margin:2px 0}.other-projects{margin-top:22px;padding:17px 18px;border:1px solid rgba(255,255,255,.06);border-radius:7px;background:rgba(255,255,255,.015)}.other-projects .footer-label{margin-bottom:12px}.certifications{max-width:810px;margin-top:23px;padding:18px 0;border-top:1px solid var(--border)}.certification-list{display:flex;flex-wrap:wrap;gap:8px}.certification-list span{padding:7px 10px;border:1px solid var(--border);border-radius:5px;color:#aaa6b2;font-size:9px}.phone-link{display:inline-flex;align-items:center;gap:8px;margin-top:17px;color:#aaa6b2;font-size:11px}.phone-link:hover{color:#d6c5ff}.phone-icon{display:grid;place-items:center;width:26px;height:26px;border:1px solid var(--border);border-radius:50%;color:#bea6fb}
 .technology-pill{min-width:108px;padding:0 14px;gap:8px}
+.project-logo{position:relative;z-index:1;width:min(82%,320px);height:94px;object-fit:contain}.project-art-green{background:radial-gradient(ellipse at 50% 80%,rgba(72,186,132,.13),transparent 60%),linear-gradient(135deg,#17211f,#14151b)}
 
 /* Reference-matched portfolio layout */
 :root{--bg:#0b0b12;--bg-raised:#101019;--card:#14141d;--card-light:#1a1924;--text:#f7f6fa;--muted:#aaa8b2;--subtle:#777580;--purple:#8b3dff;--purple-soft:#a855f7;--border:rgba(255,255,255,.075);--content:1100px}
@@ -28,3 +29,63 @@ html{scroll-padding-top:84px}body{background:var(--bg);font-family:var(--font-ge
 @media(max-width:1050px){.section-wrap{width:calc(100% - 56px)}.nav-shell{width:calc(100% - 56px)}.nav-links{gap:17px}.nav-link{font-size:10px}.hero{min-height:610px}.hero-visual{height:500px}.about-section{grid-template-columns:1fr 1fr .7fr;gap:24px}.signature-card{height:170px}.education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){html{scroll-padding-top:72px}.nav-shell{width:calc(100% - 36px);height:68px;grid-template-columns:1fr auto}.nav-links{grid-column:auto;display:none;position:absolute;left:-18px;right:-18px;top:68px;padding:14px 22px 20px;background:rgba(11,11,18,.98);border-bottom:1px solid var(--border);align-items:stretch;gap:0}.nav-links-open{display:flex;flex-direction:column}.nav-link{padding:11px 2px;font-size:12px}.nav-cv{position:static;transform:none;align-self:flex-start;margin-top:10px}.nav-cv:hover{transform:translateY(-1px)}.menu-toggle{grid-column:2;display:grid;place-items:center;width:36px;height:36px;color:#d8c2ff;background:transparent;border:1px solid rgba(168,85,247,.35);border-radius:6px}.section-wrap{width:calc(100% - 36px)}.hero{min-height:auto;padding-top:110px;padding-bottom:62px;grid-template-columns:1fr;gap:0}.hero-copy{max-width:100%;padding:0}.hero h1{font-size:clamp(52px,13vw,72px);margin:23px 0 14px}.hero-subtitle{font-size:14px}.hero-description{max-width:420px;font-size:12px}.hero-actions{flex-wrap:wrap}.social-links{margin-top:21px}.hero-visual{width:min(100%,470px);height:440px;margin:18px auto 0;align-self:center}.hero-glow{width:100%;right:0}.hero-shape-one{right:calc(50% - 150px);width:290px;height:290px}.hero-shape-two{right:calc(50% - 160px);width:250px;height:240px}.hero-scroll{display:none}.about-section{padding-top:56px;padding-bottom:54px;grid-template-columns:1fr;gap:25px}.about-intro h2{font-size:35px}.about-facts{max-width:480px}.signature-wrap{justify-content:flex-start}.signature-card{max-width:300px;height:155px}.skills-section{padding-top:51px;padding-bottom:56px}.section-title h2{font-size:30px}.technology-pills{gap:8px;margin-top:23px}.technology-pill{height:45px;min-width:calc(33.33% - 8px);padding:0 10px;gap:7px;font-size:10px}.technology-pill>span svg{width:16px;height:16px}.skill-groups{display:none}.work-section,.experience-section,.education-section{padding-top:62px}.work-section .section-title h2,.experience-section .section-title h2,.education-section .section-title h2{font-size:29px}.projects-grid{grid-template-columns:1fr;gap:12px}.project-art{height:154px}.project-body>p{min-height:0}.experience-row{grid-template-columns:32px 1fr;gap:11px;padding:17px 0}.experience-details{grid-column:2}.experience-title h3{font-size:13px}.education-grid{grid-template-columns:1fr 1fr}.education-card{min-height:150px;padding:13px}.education-card h3{font-size:12px}.education-card p{font-size:8px}.education-card>span{font-size:7px}.ecommerce-section{margin-top:58px;padding:48px 0}.ecommerce-inner{grid-template-columns:1fr;gap:21px}.ecommerce-inner>.reveal h2{font-size:32px}.ecommerce-points{gap:0 12px}.ecommerce-points strong{font-size:9px}.contact-section{padding-top:65px;padding-bottom:60px;grid-template-columns:1fr;gap:31px}.contact-section h2{font-size:43px}.contact-links{gap:11px}.contact-card{padding:18px}.footer-main{grid-template-columns:1fr 1fr;gap:25px 14px}.footer-navigation{grid-row:2}.footer-social{grid-row:2}.back-top{justify-self:end}.footer-bottom{gap:8px}}
 @media(max-width:390px){.section-wrap{width:calc(100% - 30px)}.hero h1{font-size:49px}.hero-visual{height:395px}.technology-pill{min-width:calc(50% - 5px)}.education-grid{grid-template-columns:1fr}.education-card{min-height:130px}.ecommerce-points{grid-template-columns:1fr}.contact-section h2{font-size:38px}.footer-bottom{font-size:7px}}
+
+/* Readable type scale for portfolio content and controls */
+body{font-size:16px}
+.brand-name{font-size:15px}
+.nav-link{font-size:14px}
+.nav-cv{font-size:13px}
+.hero-badge,.section-label{font-size:13px;padding:7px 14px}
+.hero-subtitle{font-size:18px}
+.hero-description{font-size:16px;line-height:1.75}
+.hero-actions .button{font-size:14px}
+.hero-scroll{font-size:11px}
+.about-intro>p{font-size:15px;line-height:1.75}
+.about-intro .button{font-size:13px;min-height:40px}
+.about-fact small,.about-fact div>span{font-size:12px}
+.about-fact strong{font-size:14px}
+.signature-card-top span{font-size:10px}
+.signature-name{font-size:32px}
+.section-title>p{font-size:15px}
+.technology-pill{font-size:14px}
+.skill-group p{font-size:12px;line-height:1.7}
+.work-section .section-title p,.experience-section .section-title p,.education-section .section-title p{font-size:15px}
+.project-art-index,.project-art-label{font-size:10px}
+.project-body>p{font-size:14px;line-height:1.7;min-height:72px}
+.project-title-line h3{font-size:18px}
+.project-tags span{font-size:11px;padding:5px 8px}
+.project-link,.project-link-muted{font-size:13px}
+.other-projects-label{font-size:10px}
+.other-projects>div>span,.certification-list>span{font-size:12px;padding:7px 10px}
+.experience-count,.experience-details>span{font-size:12px}
+.experience-title h3{font-size:17px}
+.experience-title>span{font-size:13px}
+.experience-details ul{font-size:13px;line-height:1.75}
+.education-card>span{font-size:11px}
+.education-card h3{font-size:17px}
+.education-card p{font-size:13px;line-height:1.6}
+.education-foot{font-size:12px}
+.ecommerce-inner>.reveal p{font-size:15px;line-height:1.75}
+.ecommerce-list-head{font-size:11px}
+.ecommerce-points>div span{font-size:10px}
+.ecommerce-points strong{font-size:14px}
+.contact-links>a:not(.button){font-size:13px}
+.contact-card>span{font-size:10px}
+.contact-card>p{font-size:13px}
+.contact-card label{font-size:12px}
+.contact-card input,.contact-card textarea{font-size:14px;padding:11px 12px}
+.contact-card .button{font-size:13px;min-height:40px}
+.footer-navigation>span,.footer-social>span{font-size:10px}
+.footer-navigation>a{font-size:13px}
+.footer-bottom{font-size:11px}
+@media(max-width:760px){
+  .nav-link{font-size:15px}
+  .hero-description{font-size:16px}
+  .technology-pill{font-size:13px}
+  .project-body>p{font-size:14px}
+  .experience-title h3{font-size:16px}
+  .education-card h3{font-size:16px}
+  .education-card p{font-size:13px}
+  .ecommerce-points strong{font-size:13px}
+  .footer-bottom{font-size:11px}
+}

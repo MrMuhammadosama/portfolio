@@ -93,14 +93,15 @@ export const certifications = [
 ];
 
 export const projects = [
-  { name: "Saad Baby Toys", category: "E-commerce", description: "An online destination for children's toys, focused on product discovery, shopping, and digital brand growth.", technologies: ["Laravel", "Next.js", "React", "Tailwind CSS", "MySQL", "WooCommerce"], url: "https://saadbabytoys.com/", mark: "SBT", tone: "peach" },
-  { name: "Trackly", category: "Asset management", description: "A fixed asset management solution designed to support asset tracking, field operations, and management workflows.", technologies: ["Laravel", "PHP", "MySQL"], url: "", mark: "T", tone: "violet" },
-  { name: "Quarter Master ERP", category: "Enterprise software", description: "An ERP solution supporting business operations, inventory management, and enterprise workflows.", technologies: ["Laravel", "PHP", "MySQL"], url: "https://theqtrmaster.com/", mark: "QM", tone: "blue" },
-  { name: "AI Products", category: "AI & automation", description: "AI product and agentic AI work, including AI voice agents and LLM-based automation workflows at Alisons Technology.", technologies: ["Agentic AI", "Python", "LLMs", "API integration"], url: "", mark: "AI", tone: "violet" },
-  { name: "BabyBaba Toys", category: "E-commerce", description: "A custom e-commerce website with product management, a shopping cart, and secure checkout.", technologies: ["E-commerce", "Product management", "Checkout"], url: "", mark: "BB", tone: "peach" },
+  { name: "Saad Baby Toys", category: "E-commerce", description: "An online destination for children's toys, focused on product discovery, shopping, and digital brand growth.", technologies: ["Laravel", "Next.js", "React", "Tailwind CSS", "MySQL", "WooCommerce"], url: "https://saadbabytoys.com/", mark: "SBT", logo: "/images/projects/saad-baby-toys.webp", tone: "peach" },
+  { name: "Trackly", category: "Asset management", description: "A fixed asset management solution designed to support asset tracking, field operations, and management workflows.", technologies: ["Laravel", "PHP", "MySQL"], url: "https://trackly.alisonstech.com/", mark: "T", logo: "/images/projects/trackly.svg", tone: "violet" },
+  { name: "Quarter Master ERP", category: "Enterprise software", description: "An ERP solution supporting business operations, inventory management, and enterprise workflows.", technologies: ["Laravel", "PHP", "MySQL"], url: "https://theqtrmaster.com/", mark: "QM", logo: "/images/projects/quarter-master.svg", tone: "blue" },
+  { name: "AI Products", category: "AI & automation", description: "AI product and agentic AI work, including AI voice agents and LLM-based automation workflows at Alisons Technology.", technologies: ["Agentic AI", "Python", "LLMs", "API integration"], url: "", mark: "AI", logo: "", tone: "violet" },
+  { name: "ESG Vision", category: "Corporate website", description: "A responsive corporate WordPress website with custom functionality.", technologies: ["WordPress", "Responsive web design"], url: "https://esgvision.co/", mark: "ESG", logo: "", tone: "green" },
+  { name: "SustainESG", category: "Sustainability platform", description: "A responsive WordPress website with a clean, user-friendly design.", technologies: ["WordPress", "Responsive web design"], url: "https://sustainesg.ca/", mark: "SE", logo: "/images/projects/sustain-esg.svg", tone: "green" },
 ];
 
-export const otherProjects = ["CATEnD IGNITE Final Year Project", "Alison’s Technology", "HS Couture", "ESG Vision", "Sustain ESG", "Jamil Foundation"];
+export const otherProjects = ["CATEnD IGNITE Final Year Project", "Alison’s Technology", "HS Couture", "Jamil Foundation"];
 
 export const ecommerceHighlights = [
   "Daraz marketplace experience",

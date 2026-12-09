@@ -17,6 +17,7 @@ import {
   Plus,
   Target,
 } from "lucide-react";
+import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import Portrait from "@/components/Portrait";
 import { Reveal } from "@/components/Reveal";
@@ -193,7 +194,7 @@ export default function Home() {
             {projects.map((project, index) => (
               <Reveal key={project.name} delay={(index % 3) * 0.06}>
                 <article className="project-card">
-                  <div className={`project-art project-art-${project.tone}`}><span className="project-art-index">0{index + 1} / 0{projects.length}</span><div className="project-art-mark">{project.mark}<span>.</span></div><span className="project-art-label">{project.category}</span></div>
+                  <div className={`project-art project-art-${project.tone}`}><span className="project-art-index">0{index + 1} / 0{projects.length}</span>{project.logo ? <Image className="project-logo" src={project.logo} alt={`${project.name} logo`} width={400} height={110} unoptimized /> : <div className="project-art-mark">{project.mark}<span>.</span></div>}<span className="project-art-label">{project.category}</span></div>
                   <div className="project-body"><div className="project-title-line"><h3>{project.name}</h3>{project.url && <a href={project.url} target="_blank" rel="noreferrer" className="project-external" aria-label={`Visit ${project.name}`}><ExternalLink size={15} /></a>}</div><p>{project.description}</p><div className="project-tags">{project.technologies.map((technology) => <span key={technology}>{technology}</span>)}</div>{project.url ? <a className="text-link project-link" href={project.url} target="_blank" rel="noreferrer">View project <ArrowUpRight size={14} /></a> : <span className="project-link-muted">Link not available</span>}</div>
                 </article>
               </Reveal>

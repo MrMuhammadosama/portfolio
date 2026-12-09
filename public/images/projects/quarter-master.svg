@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 72" fill="none">
+  <path d="M7 10h35v13H20v12h22v13H20v14H7V10Z" fill="#ef3340"/>
+  <path d="M44 10h16v52H44z" fill="#ef3340"/>
+  <text x="72" y="52" fill="#313744" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800" letter-spacing="-2">Quarter</text>
+  <text x="224" y="52" fill="#ed2e3d" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800" letter-spacing="-2">Master</text>
+</svg>

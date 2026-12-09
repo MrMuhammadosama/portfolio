@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" fill="none">
+  <g stroke="#f7f7fa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 34V20h42M25 34v18M95 34V20H53M95 34v18M25 75v15h42M25 75V57M95 75v15H53M95 75V57"/>
+  </g>
+  <g fill="#f7f7fa"><rect x="42" y="38" width="9" height="9" rx="2"/><rect x="68" y="38" width="9" height="9" rx="2"/><rect x="42" y="63" width="9" height="9" rx="2"/><rect x="68" y="63" width="9" height="9" rx="2"/></g>
+  <circle cx="25" cy="55" r="8" fill="#f02f45"/><circle cx="25" cy="55" r="3" fill="#17151e"/>
+  <text x="115" y="65" fill="#f7f7fa" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="500" letter-spacing="3">TRACKLY</text>
+  <rect x="116" y="77" width="274" height="23" rx="2" fill="#e92840"/>
+  <text x="252" y="94" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="11">BY OPAL</text>
+</svg>
