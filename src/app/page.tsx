@@ -2,14 +2,9 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  Atom,
-  Braces,
   BriefcaseBusiness,
   Code2,
-  Database,
   ExternalLink,
-  FileCode,
-  Globe,
   GraduationCap,
   Mail,
   MapPin,
@@ -34,14 +29,14 @@ import {
 } from "@/data/portfolio";
 
 const technologies = [
-  { name: "Laravel", icon: Braces },
-  { name: "PHP", icon: Code2 },
-  { name: "Next.js", icon: FileCode },
-  { name: "React", icon: Atom },
-  { name: "WordPress", icon: Globe },
-  { name: "Python", icon: Code2 },
-  { name: "JavaScript", icon: Braces },
-  { name: "MySQL", icon: Database },
+  { name: "Laravel", logo: "laravel" },
+  { name: "PHP", logo: "php" },
+  { name: "Next.js", logo: "nextdotjs" },
+  { name: "React", logo: "react" },
+  { name: "WordPress", logo: "wordpress" },
+  { name: "Python", logo: "python" },
+  { name: "JavaScript", logo: "javascript" },
+  { name: "MySQL", logo: "mysql" },
   { name: "More", icon: Plus },
 ];
 
@@ -175,9 +170,9 @@ export default function Home() {
         <section className="skills-section section-wrap" id="skills">
           <Reveal><SectionTitle label="My Skills" title="Technologies I Work With." /></Reveal>
           <div className="technology-pills">
-            {technologies.map(({ name, icon: Icon }, index) => (
+            {technologies.map(({ name, logo, icon: Icon }, index) => (
               <Reveal key={name} delay={index * 0.035}>
-                <div className="technology-pill"><span><Icon size={18} strokeWidth={1.8} /></span>{name}</div>
+                <div className="technology-pill"><span>{logo ? <Image src={`/images/technologies/${logo}.png`} alt="" width={20} height={20} /> : Icon && <Icon size={18} strokeWidth={1.8} />}</span>{name}</div>
               </Reveal>
             ))}
           </div>

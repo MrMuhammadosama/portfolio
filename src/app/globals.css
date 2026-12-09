@@ -48,6 +48,7 @@ body{font-size:16px}
 .signature-name{font-size:32px}
 .section-title>p{font-size:15px}
 .technology-pill{font-size:14px}
+.technology-pill>span img{display:block;width:20px;height:20px;object-fit:contain}
 .skill-group p{font-size:12px;line-height:1.7}
 .work-section .section-title p,.experience-section .section-title p,.education-section .section-title p{font-size:15px}
 .project-art-index,.project-art-label{font-size:10px}
